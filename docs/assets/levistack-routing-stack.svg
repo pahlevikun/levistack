@@ -3,25 +3,25 @@
   <desc id="desc">Every task routed through use-levistack takes seven steps: route, prime, invoke, hunt, apply, prove, deliver. Rules, hooks, agents, one-shots, focus skills and upstream plugins wrap the session.</desc>
   <defs>
     <marker id="arrow-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#17152E"/>
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2b0b38"/>
     </marker>
     <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4F5A8F"/>
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b36a8"/>
     </marker>
     <style>
       .sans { font-family: Inter, Helvetica, Arial, sans-serif; }
       .mono { font-family: "SFMono-Regular", Menlo, Consolas, monospace; }
-      .ink { fill: #17152E; }
-      .muted { fill: #5E6275; }
-      .blue { fill: #4F5A8F; }
+      .ink { fill: #2b0b38; }
+      .muted { fill: #68557e; }
+      .blue { fill: #6b36a8; }
       .gold { fill: #9A6F22; }
-      .inkline { stroke: #17152E; stroke-width: 1.5; fill: none; }
-      .blueline { stroke: #4F5A8F; stroke-width: 2; fill: none; }
-      .dash { stroke: #5E6275; stroke-width: 1.5; fill: none; stroke-dasharray: 6 5; }
-      .bluedash { stroke: #4F5A8F; stroke-width: 1.5; fill: none; stroke-dasharray: 6 5; }
-      .envline { stroke: #A3A6B4; stroke-width: 1.2; fill: none; stroke-dasharray: 10 6; }
-      .chip { fill: #ECEDF4; stroke: #B5BAD3; stroke-width: 1; }
-      .card { fill: #ECEDF4; stroke: #B5BAD3; stroke-width: 1; }
+      .inkline { stroke: #2b0b38; stroke-width: 1.5; fill: none; }
+      .blueline { stroke: #6b36a8; stroke-width: 2; fill: none; }
+      .dash { stroke: #68557e; stroke-width: 1.5; fill: none; stroke-dasharray: 6 5; }
+      .bluedash { stroke: #6b36a8; stroke-width: 1.5; fill: none; stroke-dasharray: 6 5; }
+      .envline { stroke: #aa9cbb; stroke-width: 1.2; fill: none; stroke-dasharray: 10 6; }
+      .chip { fill: #f0e9f7; stroke: #c2a9df; stroke-width: 1; }
+      .card { fill: #f0e9f7; stroke: #c2a9df; stroke-width: 1; }
     </style>
   </defs>
 
@@ -34,7 +34,7 @@
     <text x="32" y="110" class="blue" font-size="15" font-weight="700">Type /start (or /use-levistack) and your task. It picks the skill, runs it, proves it and shapes the reply.</text>
     <text x="32" y="130" class="muted" font-size="12">Prime and deliver always run. Hunt runs only when no first skill is clear. A skill you name skips step 04.</text>
 
-    <rect x="152" y="148" width="1296" height="44" rx="4" fill="#E6E4DE" stroke="#ADB0BC"/>
+    <rect x="152" y="148" width="1296" height="44" rx="4" fill="#E6E4DE" stroke="#b3a7c2"/>
     <text x="168" y="168" class="ink" font-size="11" font-weight="700">levistack@levistack</text>
     <text x="168" y="184" class="muted" font-size="10">root install: 51 skills, 11 agents, 42 rules, 15 commands, 5 opt-in hooks, 2 upstream plugins as dependencies &#183; group plugins ship skills only</text>
   </g>
@@ -42,7 +42,7 @@
   <!-- Envelopes and step separator -->
   <rect x="152" y="212" width="800" height="1176" rx="6" class="envline"/>
   <rect x="972" y="212" width="476" height="1176" rx="6" class="envline"/>
-  <line x1="136" y1="212" x2="136" y2="1388" stroke="#C3C5CD" stroke-width="1"/>
+  <line x1="136" y1="212" x2="136" y2="1388" stroke="#c7bfd1" stroke-width="1"/>
 
   <!-- Step labels -->
   <g class="mono" font-size="10" letter-spacing="0.8">
@@ -66,12 +66,12 @@
 
   <!-- 01 ROUTE -->
   <g class="sans">
-    <rect x="184" y="236" width="200" height="80" rx="4" fill="#F3F1EC" stroke="#ADB0BC"/>
+    <rect x="184" y="236" width="200" height="80" rx="4" fill="#F3F1EC" stroke="#b3a7c2"/>
     <text x="200" y="266" class="ink" font-size="15" font-weight="700">Your task</text>
     <text x="200" y="286" class="muted" font-size="11">a goal, a question,</text>
     <text x="200" y="301" class="muted" font-size="11">or a skill you name</text>
     <line x1="388" y1="276" x2="426" y2="276" class="inkline" marker-end="url(#arrow-ink)"/>
-    <rect x="432" y="236" width="488" height="80" rx="5" fill="#E3E5F0" stroke="#4F5A8F" stroke-width="2.5"/>
+    <rect x="432" y="236" width="488" height="80" rx="5" fill="#e9def5" stroke="#6b36a8" stroke-width="2.5"/>
     <text x="452" y="268" class="blue" font-size="22" font-weight="700">use-levistack</text>
     <text x="452" y="290" class="muted" font-size="11">Start here. The entry point for every task.</text>
     <text x="452" y="305" class="muted" font-size="11">A skill you name inside it runs as a one-shot.</text>
@@ -80,7 +80,7 @@
 
   <!-- 02 PRIME -->
   <g class="sans">
-    <rect x="184" y="348" width="736" height="80" rx="4" fill="#E3E5F0" stroke="#4F5A8F" stroke-width="1.5"/>
+    <rect x="184" y="348" width="736" height="80" rx="4" fill="#e9def5" stroke="#6b36a8" stroke-width="1.5"/>
     <text x="204" y="374" class="blue" font-size="15" font-weight="700">output-savers, step 0 (prime)</text>
     <text x="204" y="396" class="muted" font-size="12">Reads your prompt to pick the job, the safety needs and the reply length. It never rewrites your words.</text>
     <text x="204" y="416" class="muted" font-size="11">It also notes what the workspace already answers: the branch, git status, the latest handoff note.</text>
@@ -89,7 +89,7 @@
 
   <!-- 03 INVOKE -->
   <g class="sans">
-    <rect x="184" y="460" width="736" height="180" rx="4" fill="#F3F1EC" stroke="#4F5A8F" stroke-width="1.5"/>
+    <rect x="184" y="460" width="736" height="180" rx="4" fill="#F3F1EC" stroke="#6b36a8" stroke-width="1.5"/>
     <text x="204" y="486" class="blue" font-size="15" font-weight="700">invoke.md</text>
     <text x="204" y="507" class="muted" font-size="12">Picks the first skill from what you want. No clear fit goes to step 04.</text>
   </g>
@@ -117,7 +117,7 @@
 
   <!-- 04 HUNT -->
   <g class="sans">
-    <rect x="184" y="672" width="736" height="80" rx="4" fill="#E6E4DE" stroke="#ADB0BC" stroke-width="1.2"/>
+    <rect x="184" y="672" width="736" height="80" rx="4" fill="#E6E4DE" stroke="#b3a7c2" stroke-width="1.2"/>
     <text x="204" y="698" class="ink" font-size="15" font-weight="700">find-skills (hunt)</text>
     <text x="204" y="720" class="muted" font-size="12">Asks at most three questions, searches the catalog, and builds a chain of up to four skills.</text>
     <text x="204" y="740" class="muted" font-size="11">Goes to skills.sh only when nothing here fits, and installs only after your yes.</text>
@@ -126,7 +126,7 @@
 
   <!-- 05 APPLY -->
   <g class="sans">
-    <rect x="184" y="784" width="736" height="220" rx="5" fill="none" stroke="#4F5A8F" stroke-width="1.6" stroke-dasharray="8 5"/>
+    <rect x="184" y="784" width="736" height="220" rx="5" fill="none" stroke="#6b36a8" stroke-width="1.6" stroke-dasharray="8 5"/>
     <text x="204" y="810" class="blue" font-size="15" font-weight="700">skill groups (apply)</text>
     <text x="204" y="831" class="muted" font-size="12">Runs the chain one skill at a time. Each result goes to the next skill in one sentence.</text>
 
@@ -176,11 +176,11 @@
 
   <!-- 06 PROVE -->
   <g class="sans">
-    <rect x="184" y="1036" width="736" height="148" rx="4" fill="#F3F1EC" stroke="#17152E" stroke-width="1.6"/>
+    <rect x="184" y="1036" width="736" height="148" rx="4" fill="#F3F1EC" stroke="#2b0b38" stroke-width="1.6"/>
     <text x="204" y="1062" class="ink" font-size="15" font-weight="700">prove.md (prove)</text>
     <text x="204" y="1083" class="muted" font-size="12">Every claim gets fresh proof before the reply says done. Anything that leaves the session waits for you.</text>
 
-    <rect x="204" y="1098" width="216" height="70" rx="4" fill="#E3E5F0" stroke="#4F5A8F" stroke-width="1.5"/>
+    <rect x="204" y="1098" width="216" height="70" rx="4" fill="#e9def5" stroke="#6b36a8" stroke-width="1.5"/>
     <text x="218" y="1121" class="blue" font-size="13" font-weight="700">verify</text>
     <text x="218" y="1139" class="muted" font-size="10">fresh proof that matches the claim</text>
     <text x="218" y="1154" class="muted" font-size="10">says what was not checked</text>
@@ -194,7 +194,7 @@
 
     <line x1="676" y1="1133" x2="704" y2="1133" class="inkline" marker-end="url(#arrow-ink)"/>
 
-    <rect x="708" y="1098" width="192" height="70" rx="4" fill="#F3F1EC" stroke="#17152E" stroke-width="1.2"/>
+    <rect x="708" y="1098" width="192" height="70" rx="4" fill="#F3F1EC" stroke="#2b0b38" stroke-width="1.2"/>
     <text x="722" y="1121" class="ink" font-size="13" font-weight="700">Re-check</text>
     <text x="722" y="1139" class="muted" font-size="10">the MR exists, the push landed,</text>
     <text x="722" y="1154" class="muted" font-size="10">the tests still pass</text>
@@ -203,15 +203,15 @@
 
   <!-- 07 DELIVER -->
   <g class="sans">
-    <rect x="184" y="1210" width="736" height="160" rx="5" fill="none" stroke="#4F5A8F" stroke-width="1.6" stroke-dasharray="8 5"/>
+    <rect x="184" y="1210" width="736" height="160" rx="5" fill="none" stroke="#6b36a8" stroke-width="1.6" stroke-dasharray="8 5"/>
     <text x="204" y="1236" class="blue" font-size="15" font-weight="700">deliver.md (deliver)</text>
     <text x="204" y="1257" class="muted" font-size="12">The same session shapes the reply before it leaves the chat.</text>
 
-    <rect x="204" y="1268" width="696" height="44" rx="4" fill="#E6E4DE" stroke="#5E6275" stroke-width="1.2" stroke-dasharray="6 4"/>
+    <rect x="204" y="1268" width="696" height="44" rx="4" fill="#E6E4DE" stroke="#68557e" stroke-width="1.2" stroke-dasharray="6 4"/>
     <text x="220" y="1287" class="ink" font-size="13" font-weight="700">1. polyglot-copywriter</text>
     <text x="220" y="1303" class="muted" font-size="10">plain words for text people read: MR text, comments, email &#183; code, ids and commands stay exact</text>
 
-    <rect x="204" y="1318" width="696" height="44" rx="4" fill="#E3E5F0" stroke="#4F5A8F" stroke-width="1.2" stroke-dasharray="6 4"/>
+    <rect x="204" y="1318" width="696" height="44" rx="4" fill="#e9def5" stroke="#6b36a8" stroke-width="1.2" stroke-dasharray="6 4"/>
     <text x="220" y="1337" class="blue" font-size="13" font-weight="700">2. output-savers</text>
     <text x="220" y="1353" class="muted" font-size="10">last gate on the reply &#183; keeps proof lines, rollback steps and "not verified" lines</text>
   </g>
@@ -222,7 +222,7 @@
     <text x="1004" y="272" class="muted" font-size="11">Wraps the whole session. Not a numbered step.</text>
 
     <!-- Rules -->
-    <rect x="1004" y="290" width="412" height="170" rx="4" fill="#F3F1EC" stroke="#17152E" stroke-width="1.4"/>
+    <rect x="1004" y="290" width="412" height="170" rx="4" fill="#F3F1EC" stroke="#2b0b38" stroke-width="1.4"/>
     <text x="1022" y="316" class="ink" font-size="14" font-weight="700">rules (42)</text>
     <text x="1022" y="336" class="muted" font-size="11">5 core rules are always on. The rest load by topic or file.</text>
     <text x="1022" y="360" class="ink" font-size="10">core 14 &#183; architecture 15 &#183; elixir 7 &#183; go 3 &#183; python 1 &#183; design 1</text>
@@ -231,7 +231,7 @@
     <text x="1022" y="428" class="gold" font-size="11" font-weight="700">the agent proves / you approve what goes out</text>
 
     <!-- Hooks -->
-    <rect x="1004" y="476" width="412" height="170" rx="4" fill="#F3F1EC" stroke="#17152E" stroke-width="1.4"/>
+    <rect x="1004" y="476" width="412" height="170" rx="4" fill="#F3F1EC" stroke="#2b0b38" stroke-width="1.4"/>
     <text x="1022" y="502" class="ink" font-size="14" font-weight="700">hooks (5, opt-in)</text>
     <text x="1022" y="522" class="muted" font-size="11">Run on tool calls, so they work even when the agent forgets.</text>
     <text x="1022" y="546" class="ink" font-size="10">careful-guard &#183; asks before rm -rf, force-push, reset --hard</text>
@@ -242,7 +242,7 @@
     <text x="1022" y="636" class="muted" font-size="10">turn one on: touch ~/.levistack/&lt;hook&gt;.on</text>
 
     <!-- One-shot -->
-    <rect x="1004" y="662" width="412" height="146" rx="4" fill="none" stroke="#5E6275" stroke-width="1.4" stroke-dasharray="6 5"/>
+    <rect x="1004" y="662" width="412" height="146" rx="4" fill="none" stroke="#68557e" stroke-width="1.4" stroke-dasharray="6 5"/>
     <text x="1022" y="688" class="ink" font-size="14" font-weight="700">Named skill (one-shot)</text>
     <text x="1022" y="708" class="muted" font-size="11">Name a skill inside /use-levistack: prime, run it, prove,</text>
     <text x="1022" y="724" class="muted" font-size="11">deliver. There is no step 04 hunt.</text>
@@ -252,29 +252,29 @@
     <text x="1022" y="796" class="muted" font-size="10">15 commands save a flow: /start /evidence /rumbling /ship</text>
 
     <!-- Agents -->
-    <rect x="1004" y="830" width="412" height="170" rx="4" fill="#ECEDF4" stroke="#4F5A8F" stroke-width="1.5"/>
+    <rect x="1004" y="830" width="412" height="170" rx="4" fill="#f0e9f7" stroke="#6b36a8" stroke-width="1.5"/>
     <text x="1022" y="856" class="blue" font-size="14" font-weight="700">agents/ (optional spawn)</text>
     <text x="1022" y="876" class="muted" font-size="11">A helper takes one bounded job and reports back.</text>
     <text x="1022" y="891" class="muted" font-size="11">Routing stays in the session.</text>
   </g>
   <g class="sans" font-size="10">
-    <rect x="1022" y="902" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1030" y="916" class="ink">context-harvester</text>
-    <rect x="1150" y="902" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1158" y="916" class="ink">explorer</text>
-    <rect x="1278" y="902" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1286" y="916" class="ink">planner</text>
-    <rect x="1022" y="926" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1030" y="940" class="ink">coordinator</text>
-    <rect x="1150" y="926" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1158" y="940" class="ink">scaffolder</text>
-    <rect x="1278" y="926" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1286" y="940" class="ink">implementer</text>
-    <rect x="1022" y="950" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1030" y="964" class="ink">tdd-runner</text>
-    <rect x="1150" y="950" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1158" y="964" class="ink">reviewer</text>
-    <rect x="1278" y="950" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1286" y="964" class="ink">security-reviewer</text>
-    <rect x="1022" y="974" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1030" y="988" class="ink">bulk-reader</text>
-    <rect x="1150" y="974" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#B5BAD3"/><text x="1158" y="988" class="ink">template-writer</text>
+    <rect x="1022" y="902" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1030" y="916" class="ink">context-harvester</text>
+    <rect x="1150" y="902" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1158" y="916" class="ink">explorer</text>
+    <rect x="1278" y="902" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1286" y="916" class="ink">planner</text>
+    <rect x="1022" y="926" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1030" y="940" class="ink">coordinator</text>
+    <rect x="1150" y="926" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1158" y="940" class="ink">scaffolder</text>
+    <rect x="1278" y="926" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1286" y="940" class="ink">implementer</text>
+    <rect x="1022" y="950" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1030" y="964" class="ink">tdd-runner</text>
+    <rect x="1150" y="950" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1158" y="964" class="ink">reviewer</text>
+    <rect x="1278" y="950" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1286" y="964" class="ink">security-reviewer</text>
+    <rect x="1022" y="974" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1030" y="988" class="ink">bulk-reader</text>
+    <rect x="1150" y="974" width="122" height="20" rx="3" fill="#F3F1EC" stroke="#c2a9df"/><text x="1158" y="988" class="ink">template-writer</text>
   </g>
   <line x1="921" y1="915" x2="1003" y2="915" class="bluedash"/>
 
   <g class="sans">
     <!-- Focus -->
-    <rect x="1004" y="1040" width="412" height="120" rx="4" fill="none" stroke="#5E6275" stroke-width="1.4" stroke-dasharray="6 5"/>
+    <rect x="1004" y="1040" width="412" height="120" rx="4" fill="none" stroke="#68557e" stroke-width="1.4" stroke-dasharray="6 5"/>
     <text x="1022" y="1066" class="ink" font-size="14" font-weight="700">focus (any step)</text>
     <text x="1022" y="1086" class="muted" font-size="11">Stuck or pulled off track? These work at any point.</text>
     <rect x="1022" y="1098" width="184" height="46" rx="3" class="chip"/>
@@ -285,7 +285,7 @@
     <text x="1226" y="1133" class="muted" font-size="10">a tangent goes on LATER.md</text>
 
     <!-- Upstream -->
-    <rect x="1004" y="1210" width="412" height="160" rx="4" fill="none" stroke="#4F5A8F" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <rect x="1004" y="1210" width="412" height="160" rx="4" fill="none" stroke="#6b36a8" stroke-width="1.5" stroke-dasharray="6 5"/>
     <text x="1022" y="1236" class="blue" font-size="14" font-weight="700">upstream plugins (2)</text>
     <text x="1022" y="1256" class="muted" font-size="11">Own repos, own plugins. Installing or updating</text>
     <text x="1022" y="1272" class="muted" font-size="11">levistack pulls them in as dependencies.</text>
