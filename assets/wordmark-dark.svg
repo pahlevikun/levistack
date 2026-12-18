@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 240" width="520" height="240" role="img" aria-label="Murk, the levistack mug wordmark">
   <rect width="520" height="240" fill="#14110d"/>
   <g transform="translate(36 52) scale(0.265)">  <g transform="translate(106 106) scale(0.586)">
-    <defs><linearGradient id="sqg66589a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7e73aa"/><stop offset="1" stop-color="#52467b"/></linearGradient></defs>
+    <defs><linearGradient id="sqg66589a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#af5ebf"/><stop offset="1" stop-color="#823190"/></linearGradient></defs>
     <path class="pop" d="M150 0H400L512 112V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg66589a)"/>
-    <path class="pop d2" d="M400 0L512 112H400Z" fill="#f27b5c"/>
+    <path class="pop d2" d="M400 0L512 112H400Z" fill="#F0A8D8"/>
     <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
     <g>
       <path class="pop d3" d="M196 224 L201 336 Q203 352 219 352 H283 Q299 352 301 336 L306 224 Z" fill="#ffffff"/>
@@ -15,5 +15,5 @@
   </g></g>
   <text class="word" x="168" y="112" font-family="system-ui,sans-serif" font-size="40" font-weight="650" fill="#e9e1ce">levistack</text>
   <text class="tag" x="168" y="150" font-family="system-ui,sans-serif" font-size="15" fill="#B2A994">A checked workflow for a coding agent.</text>
-  <rect class="rule" x="168" y="170" width="110" height="5" rx="2.5" fill="#66589a"/>
+  <rect class="rule" x="168" y="170" width="110" height="5" rx="2.5" fill="#a23eb4"/>
 </svg>
