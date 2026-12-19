@@ -4,8 +4,7 @@
   <g transform="translate(106 106) scale(0.586)">
     <defs><linearGradient id="sqg66589a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#af5ebf"/><stop offset="1" stop-color="#823190"/></linearGradient></defs>
     <path class="pop" d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg66589a)"/>
-    <clipPath id="plateclip853944"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z"/></clipPath><g clip-path="url(#plateclip853944)"><rect class="pop d2" x="-50" y="-36" width="100" height="72" rx="20" fill="#F0A8D8" transform="translate(456 56) rotate(-45)"/></g>
-    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+        <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
     <g>
       <path class="pop d3" d="M196 224 L201 336 Q203 352 219 352 H283 Q299 352 301 336 L306 224 Z" fill="#ffffff"/>
       <path class="draw d3" d="M306 240 C 346 240, 346 296, 308 296" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" style="--l:95"/>

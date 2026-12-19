@@ -1,18 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Murk, the levistack mug">
-  <defs><style>.draw{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 4.6s cubic-bezier(.22,1,.36,1) infinite}.draw.d2{animation-delay:.25s}.draw.d3{animation-delay:.5s}.draw.d4{animation-delay:.75s}.pop{transform-box:fill-box;transform-origin:center;animation:pop 4.6s cubic-bezier(.34,1.56,.64,1) infinite}.pop.d2{animation-delay:.25s}.pop.d3{animation-delay:.5s}.pop.d4{animation-delay:.75s}@keyframes draw{0%{stroke-dashoffset:var(--l);opacity:1}40%{stroke-dashoffset:0}88%{stroke-dashoffset:0;opacity:1}96%{stroke-dashoffset:0;opacity:0}100%{stroke-dashoffset:var(--l);opacity:0}}@keyframes pop{0%,32%{transform:scale(0);opacity:0}48%{transform:scale(1.12);opacity:1}56%{transform:scale(1)}88%{transform:scale(1);opacity:1}100%{transform:scale(1);opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}</style></defs>
-  <rect width="512" height="512" fill="#14110d"/>
-  <rect x="24" y="24" width="464" height="464" rx="104" fill="#14110d" stroke="#2f2a21" stroke-width="6"/>
-  <g transform="translate(106 106) scale(0.586)">
-    <defs><linearGradient id="sqg66589a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#af5ebf"/><stop offset="1" stop-color="#823190"/></linearGradient></defs>
-    <path class="pop" d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#sqg66589a)"/>
-    <clipPath id="plateclip038115"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z"/></clipPath><g clip-path="url(#plateclip038115)"><rect class="pop d2" x="-50" y="-36" width="100" height="72" rx="20" fill="#F0A8D8" transform="translate(456 56) rotate(-45)"/></g>
-    <g transform="translate(256 272) scale(1.12) translate(-256 -272)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="levistack icon, animated">
+<defs><style>
+.plate{transform-origin:256px 256px;animation:plate 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes plate{0%{transform:scale(.93);opacity:0}8%{transform:scale(1);opacity:1}92%{transform:scale(1);opacity:1}100%{transform:scale(.93);opacity:0}}
+.gate{animation:gate 5.2s ease-in-out infinite}
+@keyframes gate{0%,10%{opacity:0}16%{opacity:1}84%{opacity:1}90%,100%{opacity:0}}
+
+.cup{transform-box:fill-box;transform-origin:center;animation:cup 5.2s cubic-bezier(.34,1.56,.64,1) infinite}
+@keyframes cup{0%,18%{transform:scale(.7);opacity:0}30%,86%{transform:scale(1);opacity:1}95%,100%{transform:scale(.7);opacity:0}}
+.hnd{stroke-dasharray:90 100;animation:hnd 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes hnd{0%,32%{stroke-dashoffset:95}46%,86%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:95}}
+.stm{stroke-dasharray:60 70;animation:stm 5.2s cubic-bezier(.22,1,.36,1) infinite}
+@keyframes stm{0%,48%{stroke-dashoffset:65}62%,86%{stroke-dashoffset:0}95%,100%{stroke-dashoffset:65}}
+.swy{animation:swy 5.2s ease-in-out infinite}
+@keyframes swy{0%,100%{transform:translate(0,0)}50%{transform:translate(4px,-6px)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important;stroke-dashoffset:0!important;opacity:1!important;transform:none!important}}
+</style>
+<linearGradient id="plate" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BB76C9"/><stop offset="1" stop-color="#602C6B"/></linearGradient></defs>
+<g class="plate"><path d="M150 0H362A150 150 0 0 1 512 150V362A150 150 0 0 1 362 512H150A150 150 0 0 1 0 362V150A150 150 0 0 1 150 0Z" fill="url(#plate)"/></g>
+<g class="gate"><g transform="translate(-110.5 -88.3) scale(1.347)">
+<g transform="translate(256 272) scale(1.12) translate(-256 -272)">
     <g>
-      <path class="pop d3" d="M196 224 L201 336 Q203 352 219 352 H283 Q299 352 301 336 L306 224 Z" fill="#ffffff"/>
-      <path class="draw d3" d="M306 240 C 346 240, 346 296, 308 296" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" style="--l:95"/>
-      <path class="draw d4" d="M228 200 C 224 188, 234 182, 230 170" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" style="--l:40"/>
-      <path class="draw d4" d="M264 204 C 261 194, 269 189, 266 178" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" style="--l:32"/>
+      <path class="cup" d="M196 224 L201 336 Q203 352 219 352 H283 Q299 352 301 336 L306 224 Z" fill="#ffffff"/>
+      <path class="hnd" d="M306 240 C 346 240, 346 296, 308 296" fill="none" stroke="#ffffff" stroke-width="18" stroke-linecap="round" />
+      <g class="swy"><path class="stm" d="M228 200 C 224 188, 234 182, 230 170" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" />
+      <path class="stm" d="M264 204 C 261 194, 269 189, 266 178" fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round" /></g>
     </g>
     </g>
-  </g>
+</g></g>
 </svg>
